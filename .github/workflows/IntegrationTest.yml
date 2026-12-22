@@ -26,6 +26,5 @@ jobs:
       localregistry: "https://github.com/ITensor/ITensorRegistry.git"
       pkgs: |
         [
-              "ITensorBase",
               "UnallocatedArrays"
             ]
