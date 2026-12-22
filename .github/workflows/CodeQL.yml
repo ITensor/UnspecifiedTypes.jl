@@ -3,6 +3,7 @@ on:
   pull_request:
     branches:
       - "main"
+      - "release-*"
 concurrency:
   group: "${{ github.workflow }}-${{ github.ref }}"
   cancel-in-progress: "${{ startsWith(github.ref, 'refs/pull/') }}"
@@ -13,4 +14,4 @@ permissions:
 jobs:
   codeql:
     name: "CodeQL"
-    uses: "ITensor/ITensorActions/.github/workflows/CodeQL.yml@v2"
+    uses: "ITensor/ITensorActions/.github/workflows/CodeQL.yml@v3"
